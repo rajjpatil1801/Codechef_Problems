@@ -8,12 +8,11 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 0**
+**Total solved: 1**
 
+## Codeforces
 
-## CodeChef
-
-Solutions organized by difficulty rating.
+Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
 
 **Solved: 0**
 
@@ -22,6 +21,48 @@ Solutions organized by difficulty rating.
 | — | 0 |
 
 
+## LeetCode
+
+Solutions organized by primary topic folder.
+
+**Solved: 0**
+
+| Topic | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## CSES
+
+Solutions from the CSES Problem Set, organized by section.
+
+**Solved: 0**
+
+| Section | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## CodeChef
+
+Solutions organized by difficulty rating.
+
+**Solved: 1**
+
+| Difficulty | Solved |
+| --- | --- |
+| [800](./codechef/800) | 1 |
+
+
+## GeeksforGeeks
+
+Solutions organized by difficulty level.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
 
 
 _Last updated: 2026-12-05_
