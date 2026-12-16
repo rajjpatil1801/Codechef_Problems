@@ -1,0 +1,10 @@
+# cook your dish here
+t = int(input())
+for _ in range(t):
+    n,k = map(int,input().split())
+    a = list(map(int,input().split()))
+    a.sort()
+    if k>=n:
+        print(a[n-1])
+    else:
+        print(a[k])
