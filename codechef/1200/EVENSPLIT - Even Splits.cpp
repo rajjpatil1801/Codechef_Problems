@@ -12,7 +12,7 @@ for _ in range(t):
             ones += 1
     
     if(n<=2):
-        print("".join(map(str,a)))
+        print(a)
         continue
     ans = []
     for i in range(zeros):
