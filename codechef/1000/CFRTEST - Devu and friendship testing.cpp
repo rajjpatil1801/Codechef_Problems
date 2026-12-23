@@ -2,6 +2,6 @@
 t = int(input())
 for _ in range(t):
     n = int(input())
-    nums = [int(x) for x in input().split()]
-    s = set(nums)
+    a = list(map(int,input().split()))
+    s = set(a)
     print(len(s))
